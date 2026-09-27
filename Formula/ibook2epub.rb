@@ -3,8 +3,8 @@ class Ibook2epub < Formula
 
   desc "Convert Apple Books epub package directories into spec-valid epub files"
   homepage "https://github.com/raeq/ibook2epub"
-  url "https://files.pythonhosted.org/packages/c1/74/be226ca56f1ddaea5dddda8918ad335af2be7584bc695ecff00abaeba83c/ibook2epub-2.3.1.tar.gz"
-  sha256 "f2f6598ca59bd77c5056638afbdbaa75906c664161acffd51aa9efc3a890dc7e"
+  url "https://files.pythonhosted.org/packages/31/08/21db17655a142ce9c61e7ee05a6cd70f40ff41b9811201ccee5c2bcee169/ibook2epub-2.4.0.tar.gz"
+  sha256 "9e792bd4830e5f1cf46e855d289faae411ca0f352114186d0bc20403381f5725"
   license "MIT"
 
   depends_on "python@3.13"
